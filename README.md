@@ -8,6 +8,9 @@ copy (and optionally the Christmas Special folder). Your files, settings, saves 
 in your browser.
 
 Press **F9** or the **Options** button (or Back on a controller) in game for the options menu (F12 opens the browser's developer tools): control remapping, Christmas
-Special on/off, volume, fullscreen.
+Special on/off, volume, fullscreen, and level packs: make a pack from your own levels, choose which one to play
+(F4 > customized plays it back to back), and download it as a .zip. The **Levels** button under the game adds
+levels or packs from friends.
 
 *Jetpack* © 1993 Adam Pedersen. FM sound by [ymfm](https://github.com/aaronsgiles/ymfm) (BSD 3-Clause).
+Zip support by [miniz](https://github.com/richgel999/miniz) (MIT).
